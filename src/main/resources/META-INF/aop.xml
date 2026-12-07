@@ -1,0 +1,10 @@
+<!DOCTYPE aspectj PUBLIC "-//AspectJ//DTD//EN" "http://www.eclipse.org/aspectj/dtd/aspectj.dtd">
+<aspectj>
+    <weaver options="-verbose">
+        <include within="ma.enset.logistique..*"/>
+    </weaver>
+    <aspects>
+        <aspect name="ma.enset.logistique.aspect.LoggingAspect"/>
+        <aspect name="ma.enset.logistique.aspect.SecurityAspect"/>
+    </aspects>
+</aspectj>
