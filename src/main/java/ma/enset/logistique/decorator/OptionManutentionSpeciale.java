@@ -2,10 +2,6 @@ package ma.enset.logistique.decorator;
 
 import ma.enset.logistique.model.Troncon;
 
-/**
- * PATTERN DECORATOR — Décorateur concret
- * Ajoute une option de manutention spéciale : +7 DH au coût du tronçon.
- */
 public class OptionManutentionSpeciale extends TronconDecorator {
 
     private static final double SURCOÛT = 7.0;

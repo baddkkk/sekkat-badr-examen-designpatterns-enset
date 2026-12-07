@@ -4,11 +4,7 @@ import ma.enset.logistique.model.Site;
 import ma.enset.logistique.model.Troncon;
 import ma.enset.logistique.strategy.PolitiqueTarifaire;
 
-/**
- * PATTERN DECORATOR — Composant abstrait
- * Permet d'ajouter dynamiquement des options cumulables à un Troncon
- * sans modifier la classe Troncon.
- */
+
 public abstract class TronconDecorator extends Troncon {
 
     protected final Troncon tronconDecore;

@@ -5,18 +5,8 @@ import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
 import org.aspectj.lang.annotation.Pointcut;
 
-/**
- * PATTERN AOP — Aspect de journalisation
- * Journalise tous les appels aux méthodes du modèle applicatif.
- * Consigne le nom de la méthode et l'issue (succès ou exception).
- */
 @Aspect
 public class LoggingAspect {
-
-    /**
-     * Pointcut : toutes les méthodes publiques dans les packages model, state,
-     * strategy, adapter, decorator, observer.
-     */
     @Pointcut("execution(public * ma.enset.logistique.model..*(..))   || " +
               "execution(public * ma.enset.logistique.state..*(..))   || " +
               "execution(public * ma.enset.logistique.strategy..*(..))|| " +

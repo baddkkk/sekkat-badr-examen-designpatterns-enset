@@ -3,11 +3,6 @@ package ma.enset.logistique.model;
 import ma.enset.logistique.strategy.PolitiqueTarifaire;
 import ma.enset.logistique.strategy.TarifStandard;
 
-/**
- * Représente un tronçon reliant deux sites avec une distance positive (en km).
- * Utilise le PATTERN STRATEGY pour sa politique tarifaire.
- * Est la composante de base du PATTERN DECORATOR.
- */
 public class Troncon {
 
     private final Site siteDepart;
@@ -25,7 +20,6 @@ public class Troncon {
         this.politique   = new TarifStandard(); // politique par défaut
     }
 
-    // --- Strategy : on peut remplacer la politique à tout moment ---
     public void setPolitique(PolitiqueTarifaire politique) {
         if (politique == null) throw new IllegalArgumentException("La politique tarifaire ne peut pas être nulle.");
         this.politique = politique;
@@ -33,9 +27,6 @@ public class Troncon {
 
     public PolitiqueTarifaire getPolitique() { return politique; }
 
-    /**
-     * Calcule le coût du tronçon selon la politique et le poids du colis.
-     */
     public double calculerCout(double poidsKg) {
         return politique.calculerCout(poidsKg, distanceKm);
     }

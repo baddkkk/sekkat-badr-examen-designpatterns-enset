@@ -3,10 +3,7 @@ package ma.enset.logistique.state;
 import ma.enset.logistique.model.Expedition;
 import ma.enset.logistique.model.Troncon;
 
-/**
- * PATTERN STATE — État concret : En Transit
- * Autorise uniquement confirmerLivraison().
- */
+
 public class EtatEnTransit implements EtatExpedition {
 
     @Override

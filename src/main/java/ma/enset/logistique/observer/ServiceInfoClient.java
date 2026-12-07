@@ -2,10 +2,6 @@ package ma.enset.logistique.observer;
 
 import ma.enset.logistique.model.Expedition;
 
-/**
- * PATTERN OBSERVER — Observateur concret
- * Service d'information client : simule l'envoi d'une notification au client.
- */
 public class ServiceInfoClient implements ObservateurExpedition {
 
     @Override

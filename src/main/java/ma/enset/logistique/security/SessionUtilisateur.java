@@ -1,9 +1,6 @@
 package ma.enset.logistique.security;
 
-/**
- * Gère la session utilisateur courante.
- * Utilisé par le SecurityAspect pour contrôler l'accès aux opérations sensibles.
- */
+
 public class SessionUtilisateur {
 
     public enum Role {

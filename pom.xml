@@ -19,8 +19,7 @@
     </properties>
 
     <dependencies>
-
-        <!-- AspectJ Runtime -->
+        
         <dependency>
             <groupId>org.aspectj</groupId>
             <artifactId>aspectjrt</artifactId>
@@ -32,7 +31,6 @@
             <version>${aspectj.version}</version>
         </dependency>
 
-        <!-- JavaFX -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
@@ -44,7 +42,6 @@
             <version>${javafx.version}</version>
         </dependency>
 
-        <!-- JUnit 5 -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
@@ -57,7 +54,6 @@
     <build>
         <plugins>
 
-            <!-- AspectJ compiler -->
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>aspectj-maven-plugin</artifactId>
@@ -83,7 +79,6 @@
                 </executions>
             </plugin>
 
-            <!-- JavaFX runner -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
@@ -93,7 +88,6 @@
                 </configuration>
             </plugin>
 
-            <!-- Surefire for JUnit 5 -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>

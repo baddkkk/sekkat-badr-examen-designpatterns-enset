@@ -21,11 +21,7 @@ import ma.enset.logistique.model.Troncon;
 import ma.enset.logistique.observer.ObservateurExpedition;
 import ma.enset.logistique.security.SessionUtilisateur;
 
-/**
- * QUESTION 6 — Interface graphique JavaFX
- * Permet de créer une expédition, ajouter des tronçons,
- * estimer le coût et suivre les transitions d'état.
- */
+
 public class MainApp extends Application {
 
     // ---- State ----
@@ -71,9 +67,7 @@ public class MainApp extends Application {
         primaryStage.show();
     }
 
-    // ----------------------------------------------------------------
-    // Header
-    // ----------------------------------------------------------------
+
     private HBox buildHeader() {
         HBox header = new HBox();
         header.setStyle("-fx-background-color: #313244; -fx-padding: 15;");
@@ -87,9 +81,6 @@ public class MainApp extends Application {
         return header;
     }
 
-    // ----------------------------------------------------------------
-    // Left panel — forms
-    // ----------------------------------------------------------------
     private ScrollPane buildFormPanel() {
         VBox panel = new VBox(16);
         panel.setPadding(new Insets(16));
@@ -125,7 +116,6 @@ public class MainApp extends Application {
             SessionUtilisateur.connecter("utilisateur1", role);
             log("Session : rôle changé → " + role);
         });
-        // Connect immediately
         SessionUtilisateur.connecter("utilisateur1", SessionUtilisateur.Role.AGENT);
         box.getChildren().addAll(title, cbRole);
         return box;
@@ -197,9 +187,6 @@ public class MainApp extends Application {
         return box;
     }
 
-    // ----------------------------------------------------------------
-    // Center panel — status
-    // ----------------------------------------------------------------
     private VBox buildStatusPanel() {
         VBox panel = new VBox(16);
         panel.setPadding(new Insets(20));
@@ -227,9 +214,7 @@ public class MainApp extends Application {
         return panel;
     }
 
-    // ----------------------------------------------------------------
-    // Bottom panel — log
-    // ----------------------------------------------------------------
+
     private VBox buildLogPanel() {
         VBox panel = new VBox(6);
         panel.setPadding(new Insets(10, 16, 16, 16));
@@ -255,9 +240,7 @@ public class MainApp extends Application {
         return panel;
     }
 
-    // ----------------------------------------------------------------
-    // Actions
-    // ----------------------------------------------------------------
+
     private void creerExpedition() {
         try {
             String ref   = tfColisRef.getText().trim();
@@ -344,9 +327,6 @@ public class MainApp extends Application {
         log("✅ confirmerLivraison() appelé — État : " + expeditionCourante.getEtatCourant());
     }
 
-    // ----------------------------------------------------------------
-    // Helpers
-    // ----------------------------------------------------------------
     private void updateEtat() {
         if (expeditionCourante == null) return;
         String etat = expeditionCourante.getEtatCourant();

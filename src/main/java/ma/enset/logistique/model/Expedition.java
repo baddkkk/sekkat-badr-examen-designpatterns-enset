@@ -16,7 +16,6 @@ public class Expedition {
     private final List<Troncon> itineraire = new ArrayList<>();
     private EtatExpedition etatCourant;
 
-    // PATTERN OBSERVER : liste des abonnés
     private final List<ObservateurExpedition> observateurs = new ArrayList<>();
 
     public Expedition(Colis colis) {
@@ -26,7 +25,6 @@ public class Expedition {
         this.etatCourant  = new EtatPreparation();
     }
 
-    // Opérations métier (déléguées à l'état courant — PATTERN STATE)
 
     public void ajouterTroncon(Troncon troncon) {
         etatCourant.ajouterTroncon(this, troncon);
@@ -40,7 +38,6 @@ public class Expedition {
         etatCourant.confirmerLivraison(this);
     }
 
-    // Calcul du coût — PATTERN STRATEGY
 
     public double estimerCout() {
         if (!itineraireValide()) {
@@ -51,7 +48,6 @@ public class Expedition {
                 .sum();
     }
 
-    // Validation de l'itinéraire
 
     public boolean itineraireValide() {
         if (itineraire.isEmpty()) return false;
@@ -64,7 +60,6 @@ public class Expedition {
         return true;
     }
 
-    // PATTERN OBSERVER
 
     public void abonner(ObservateurExpedition observateur) {
         if (!observateurs.contains(observateur)) {
@@ -82,7 +77,6 @@ public class Expedition {
         }
     }
 
-    // Accesseurs internes (utilisés par les états)
 
     public void setEtat(EtatExpedition etat) {
         this.etatCourant = etat;
@@ -90,7 +84,6 @@ public class Expedition {
 
     public List<Troncon> getItineraire() { return itineraire; }
 
-    // Accesseurs publics
 
     public String getId()              { return id; }
     public Colis getColis()            { return colis; }

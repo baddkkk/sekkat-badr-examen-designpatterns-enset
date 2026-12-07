@@ -3,11 +3,7 @@ package ma.enset.logistique.state;
 import ma.enset.logistique.model.Expedition;
 import ma.enset.logistique.model.Troncon;
 
-/**
- * PATTERN STATE — État concret : Préparation
- * Seul état qui autorise la modification de l'itinéraire.
- * Peut passer à En Transit via expedier() si l'itinéraire est valide.
- */
+
 public class EtatPreparation implements EtatExpedition {
 
     @Override

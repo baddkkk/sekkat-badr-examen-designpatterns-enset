@@ -1,9 +1,5 @@
 package ma.enset.logistique.strategy;
 
-/**
- * PATTERN STRATEGY — Stratégie concrète
- * Tarif express : 10 + 0.12 × d + 2 × p (en DH)
- */
 public class TarifExpress implements PolitiqueTarifaire {
 
     @Override

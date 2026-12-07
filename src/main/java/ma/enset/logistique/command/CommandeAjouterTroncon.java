@@ -3,10 +3,6 @@ package ma.enset.logistique.command;
 import ma.enset.logistique.model.Expedition;
 import ma.enset.logistique.model.Troncon;
 
-/**
- * PATTERN COMMAND — Commande concrète
- * Encapsule l'ajout d'un tronçon à une expédition.
- */
 public class CommandeAjouterTroncon implements CommandeExpedition {
 
     private final Expedition expedition;

@@ -12,11 +12,8 @@ public class AncienCalculateurAdapter implements PolitiqueTarifaire {
 
     @Override
     public double calculerCout(double poidsKg, double distanceKm) {
-        // Conversion kg → grammes, arrondi au gramme le plus proche
         int poidsGrammes = (int) Math.round(poidsKg * 1000);
-        // Appel à l'ancien calculateur
         int centimes = ancienCalculateur.prixCentimes(poidsGrammes, distanceKm);
-        // Conversion centimes → DH
         return centimes / 100.0;
     }
 
