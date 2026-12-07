@@ -24,11 +24,9 @@ import ma.enset.logistique.security.SessionUtilisateur;
 
 public class MainApp extends Application {
 
-    // ---- State ----
     private Expedition expeditionCourante;
     private final StringBuilder logBuffer = new StringBuilder();
 
-    // ---- UI controls ----
     private Label lblEtat;
     private Label lblCout;
     private TextArea taLog;
